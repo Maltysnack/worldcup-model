@@ -1,7 +1,7 @@
 {
  "tournament": "wc2030",
  "name": "World Cup 2030",
- "as_of": "2026-11-23",
+ "as_of": "2026-12-01",
  "layers": {
   "form": false,
   "nt": true,
@@ -12,11 +12,11 @@
  "teams": [
   {
    "team": "Spain",
-   "p_champion": 0.29,
-   "p_final": 0.4014,
+   "p_champion": 0.2782,
+   "p_final": 0.3923,
    "p_qualify": 1.0,
    "rating_now": 2190,
-   "p_champion_elo": 0.2466,
+   "p_champion_elo": 0.2382,
    "elo": 2150,
    "layers": {
     "nt": 15,
@@ -25,11 +25,11 @@
   },
   {
    "team": "Argentina",
-   "p_champion": 0.1397,
-   "p_final": 0.2381,
+   "p_champion": 0.1416,
+   "p_final": 0.2354,
    "p_qualify": 1.0,
    "rating_now": 2107,
-   "p_champion_elo": 0.1275,
+   "p_champion_elo": 0.1314,
    "elo": 2083,
    "layers": {
     "nt": 25
@@ -37,11 +37,11 @@
   },
   {
    "team": "England",
-   "p_champion": 0.1087,
-   "p_final": 0.1966,
+   "p_champion": 0.1085,
+   "p_final": 0.1955,
    "p_qualify": 1.0,
    "rating_now": 2078,
-   "p_champion_elo": 0.1121,
+   "p_champion_elo": 0.1312,
    "elo": 2070,
    "layers": {
     "nt": 8
@@ -49,11 +49,11 @@
   },
   {
    "team": "France",
-   "p_champion": 0.0668,
-   "p_final": 0.1343,
+   "p_champion": 0.0623,
+   "p_final": 0.1237,
    "p_qualify": 1.0,
    "rating_now": 2026,
-   "p_champion_elo": 0.078,
+   "p_champion_elo": 0.0704,
    "elo": 2024,
    "layers": {
     "nt": 3
@@ -61,11 +61,11 @@
   },
   {
    "team": "Portugal",
-   "p_champion": 0.0469,
-   "p_final": 0.0998,
+   "p_champion": 0.0553,
+   "p_final": 0.1122,
    "p_qualify": 1.0,
    "rating_now": 2003,
-   "p_champion_elo": 0.0432,
+   "p_champion_elo": 0.0407,
    "elo": 1977,
    "layers": {
     "nt": 1,
@@ -74,11 +74,11 @@
   },
   {
    "team": "Morocco",
-   "p_champion": 0.0447,
-   "p_final": 0.1,
+   "p_champion": 0.0499,
+   "p_final": 0.1039,
    "p_qualify": 1.0,
    "rating_now": 1992,
-   "p_champion_elo": 0.0275,
+   "p_champion_elo": 0.0323,
    "elo": 1937,
    "layers": {
     "nt": 30,
@@ -86,67 +86,67 @@
    }
   },
   {
-   "team": "Brazil",
-   "p_champion": 0.0266,
-   "p_final": 0.0627,
-   "p_qualify": 1.0,
-   "rating_now": 1944,
-   "p_champion_elo": 0.0296,
-   "elo": 1939,
-   "layers": {
-    "nt": 5
-   }
-  },
-  {
-   "team": "Netherlands",
-   "p_champion": 0.0244,
-   "p_final": 0.0548,
-   "p_qualify": 0.973,
-   "rating_now": 1928,
-   "p_champion_elo": 0.0282,
-   "elo": 1928,
-   "layers": {}
-  },
-  {
    "team": "Colombia",
-   "p_champion": 0.0227,
-   "p_final": 0.0557,
-   "p_qualify": 1.0,
+   "p_champion": 0.0293,
+   "p_final": 0.0664,
+   "p_qualify": 0.998,
    "rating_now": 1947,
-   "p_champion_elo": 0.0357,
+   "p_champion_elo": 0.0311,
    "elo": 1941,
    "layers": {
     "nt": 6
    }
   },
   {
+   "team": "Brazil",
+   "p_champion": 0.0259,
+   "p_final": 0.0643,
+   "p_qualify": 1.0,
+   "rating_now": 1944,
+   "p_champion_elo": 0.0307,
+   "elo": 1939,
+   "layers": {
+    "nt": 5
+   }
+  },
+  {
    "team": "Belgium",
-   "p_champion": 0.0221,
-   "p_final": 0.0571,
-   "p_qualify": 0.983,
+   "p_champion": 0.0253,
+   "p_final": 0.061,
+   "p_qualify": 0.995,
    "rating_now": 1933,
-   "p_champion_elo": 0.0283,
+   "p_champion_elo": 0.0285,
    "elo": 1933,
    "layers": {}
   },
   {
-   "team": "Switzerland",
-   "p_champion": 0.0203,
-   "p_final": 0.0497,
+   "team": "Netherlands",
+   "p_champion": 0.0226,
+   "p_final": 0.0548,
    "p_qualify": 0.983,
-   "rating_now": 1918,
-   "p_champion_elo": 0.0223,
-   "elo": 1918,
+   "rating_now": 1928,
+   "p_champion_elo": 0.0258,
+   "elo": 1928,
    "layers": {}
   },
   {
    "team": "Germany",
-   "p_champion": 0.0191,
-   "p_final": 0.0496,
-   "p_qualify": 0.98,
+   "p_champion": 0.0209,
+   "p_final": 0.0534,
+   "p_qualify": 0.978,
    "rating_now": 1923,
-   "p_champion_elo": 0.0247,
+   "p_champion_elo": 0.0276,
    "elo": 1923,
+   "layers": {}
+  },
+  {
+   "team": "Switzerland",
+   "p_champion": 0.0191,
+   "p_final": 0.0453,
+   "p_qualify": 0.968,
+   "rating_now": 1918,
+   "p_champion_elo": 0.0225,
+   "elo": 1918,
    "layers": {}
   }
  ]
