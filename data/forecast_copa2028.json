@@ -1,7 +1,7 @@
 {
  "tournament": "copa2028",
  "name": "Copa America 2028",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-08",
  "layers": {
   "form": false,
   "nt": true,
@@ -12,47 +12,47 @@
  "teams": [
   {
    "team": "Argentina",
-   "p_champion": 0.4004,
-   "p_final": 0.5511,
+   "p_champion": 0.4021,
+   "p_final": 0.5555,
    "p_qualify": 1.0,
    "rating_now": 2107,
-   "p_champion_elo": 0.3843,
+   "p_champion_elo": 0.3865,
    "elo": 2083,
    "layers": {
     "nt": 25
    }
   },
   {
-   "team": "Colombia",
-   "p_champion": 0.1209,
-   "p_final": 0.2468,
-   "p_qualify": 1.0,
-   "rating_now": 1947,
-   "p_champion_elo": 0.1282,
-   "elo": 1941,
-   "layers": {
-    "nt": 6
-   }
-  },
-  {
    "team": "Brazil",
-   "p_champion": 0.1149,
-   "p_final": 0.2463,
+   "p_champion": 0.1276,
+   "p_final": 0.257,
    "p_qualify": 1.0,
    "rating_now": 1944,
-   "p_champion_elo": 0.1133,
+   "p_champion_elo": 0.122,
    "elo": 1939,
    "layers": {
     "nt": 5
    }
   },
   {
+   "team": "Colombia",
+   "p_champion": 0.1157,
+   "p_final": 0.2441,
+   "p_qualify": 1.0,
+   "rating_now": 1947,
+   "p_champion_elo": 0.1208,
+   "elo": 1941,
+   "layers": {
+    "nt": 6
+   }
+  },
+  {
    "team": "United States",
-   "p_champion": 0.0751,
-   "p_final": 0.1715,
+   "p_champion": 0.0707,
+   "p_final": 0.1644,
    "p_qualify": 1.0,
    "rating_now": 1891,
-   "p_champion_elo": 0.0647,
+   "p_champion_elo": 0.0624,
    "elo": 1874,
    "layers": {
     "nt": 17
@@ -60,11 +60,11 @@
   },
   {
    "team": "Mexico",
-   "p_champion": 0.0729,
-   "p_final": 0.1819,
+   "p_champion": 0.0649,
+   "p_final": 0.155,
    "p_qualify": 1.0,
    "rating_now": 1895,
-   "p_champion_elo": 0.0549,
+   "p_champion_elo": 0.0508,
    "elo": 1857,
    "layers": {
     "nt": 38
@@ -72,51 +72,51 @@
   },
   {
    "team": "Paraguay",
-   "p_champion": 0.0566,
-   "p_final": 0.1316,
+   "p_champion": 0.0562,
+   "p_final": 0.1435,
    "p_qualify": 1.0,
    "rating_now": 1872,
-   "p_champion_elo": 0.0596,
+   "p_champion_elo": 0.0601,
    "elo": 1872,
    "layers": {}
   },
   {
    "team": "Uruguay",
-   "p_champion": 0.0545,
-   "p_final": 0.1325,
+   "p_champion": 0.0501,
+   "p_final": 0.1315,
    "p_qualify": 1.0,
    "rating_now": 1872,
-   "p_champion_elo": 0.0619,
+   "p_champion_elo": 0.0652,
    "elo": 1872,
    "layers": {}
   },
   {
    "team": "Ecuador",
-   "p_champion": 0.0467,
-   "p_final": 0.1273,
+   "p_champion": 0.0498,
+   "p_final": 0.13,
    "p_qualify": 1.0,
    "rating_now": 1863,
-   "p_champion_elo": 0.0581,
+   "p_champion_elo": 0.061,
    "elo": 1863,
    "layers": {}
   },
   {
    "team": "Canada",
-   "p_champion": 0.0272,
-   "p_final": 0.0775,
-   "p_qualify": 0.998,
+   "p_champion": 0.0298,
+   "p_final": 0.0833,
+   "p_qualify": 1.0,
    "rating_now": 1821,
-   "p_champion_elo": 0.0375,
+   "p_champion_elo": 0.0343,
    "elo": 1821,
    "layers": {}
   },
   {
    "team": "Chile",
-   "p_champion": 0.0093,
-   "p_final": 0.0351,
+   "p_champion": 0.0088,
+   "p_final": 0.0335,
    "p_qualify": 1.0,
    "rating_now": 1741,
-   "p_champion_elo": 0.0101,
+   "p_champion_elo": 0.0118,
    "elo": 1740,
    "layers": {
     "nt": 2
@@ -124,21 +124,21 @@
   },
   {
    "team": "Venezuela",
-   "p_champion": 0.0053,
-   "p_final": 0.0214,
+   "p_champion": 0.007,
+   "p_final": 0.0265,
    "p_qualify": 1.0,
    "rating_now": 1721,
-   "p_champion_elo": 0.0088,
+   "p_champion_elo": 0.0074,
    "elo": 1721,
    "layers": {}
   },
   {
    "team": "Panama",
-   "p_champion": 0.0047,
-   "p_final": 0.0206,
-   "p_qualify": 0.877,
+   "p_champion": 0.0053,
+   "p_final": 0.02,
+   "p_qualify": 0.887,
    "rating_now": 1702,
-   "p_champion_elo": 0.0053,
+   "p_champion_elo": 0.0041,
    "elo": 1698,
    "layers": {
     "nt": 4
