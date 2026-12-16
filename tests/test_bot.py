@@ -115,7 +115,7 @@ class BotTest(unittest.TestCase):
         self.assertEqual(self.api.calls, [], log)
 
     def test_close_due_gate_matches_run_close(self):
-        # bot.yml skips the close job when scripts/close_due.py says nothing is due.
+        # scripts/close_watch.sh sleeps for what scripts/close_due.py prints, then runs run_close.
         import importlib.util
         import pathlib
         p = pathlib.Path(__file__).resolve().parents[1] / "scripts" / "close_due.py"
@@ -123,16 +123,20 @@ class BotTest(unittest.TestCase):
         cd = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cd)
         led_dir = pathlib.Path(self.tmp.name)
-        self.assertFalse(cd.due(led_dir, NOW))  # empty ledger
+        h = lambda x: timedelta(hours=x)
+        self.assertEqual(cd.WINDOW, bot.CLOSE_WINDOW)
+        self.assertIsNone(cd.wait(led_dir, NOW, h(5)))  # empty ledger
         bot.run_bet(self.led, self.client, RATINGS, now=NOW)  # bet "a" kicks off in 30h
-        self.assertFalse(cd.due(led_dir, NOW))
-        self.assertFalse(cd.due(led_dir, NOW + timedelta(hours=26, minutes=50)))  # 3h10m out
-        self.assertTrue(cd.due(led_dir, NOW + timedelta(hours=27, minutes=5)))  # 2h55m out
-        self.assertEqual(bot.run_close(self.led, self.client, now=NOW + timedelta(hours=26, minutes=50))[0],
-                         "close: no open bets kicking off within 3 h")
-        self.assertTrue(cd.due(led_dir, NOW + timedelta(hours=29)))
-        bot.run_close(self.led, self.client, now=NOW + timedelta(hours=29))
-        self.assertFalse(cd.due(led_dir, NOW + timedelta(hours=29, minutes=30)))
+        self.assertIsNone(cd.wait(led_dir, NOW, h(5)))
+        self.assertEqual(cd.wait(led_dir, NOW + h(26), h(5)), 3.75 * 3600)  # 15 min before kickoff
+        self.assertEqual(cd.wait(led_dir, NOW + h(24), h(5)), 5 * 3600)  # job ends 1 h before kickoff
+        self.assertIsNone(cd.wait(led_dir, NOW + h(23), h(5)))  # job ends 2 h before: leave it to a later run
+        self.assertEqual(cd.wait(led_dir, NOW + h(29.9), h(5)), 0)
+        self.assertIsNone(cd.wait(led_dir, NOW + h(30), h(5)))  # kicked off
+        self.assertEqual(bot.run_close(self.led, self.client, now=NOW + h(28.7))[0],
+                         "close: no open bets kicking off within 75 min")
+        bot.run_close(self.led, self.client, now=NOW + h(29))
+        self.assertIsNone(cd.wait(led_dir, NOW + h(29.5), h(5)))
 
     def test_export_games(self):
         # scripts/export_site_v2.py: upcoming = decided games not yet kicked off.

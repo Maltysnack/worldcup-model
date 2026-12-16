@@ -39,6 +39,7 @@ def report(now: datetime, runs: list[dict], credits: int | None) -> str:
     L += ["", "## Health",
           f"- Bot runs in the last 7 days: {sum(r['createdAt'] >= since for r in runs)}, failed: {len(fails)}."]
     L += [f"  - [{r['createdAt'][:16]}Z failed]({r['url']})" for r in fails[:5]]
+    L.append(f"- Closing prices missing: {sum(s.get('closing_odds') is None for s in week_sets)} of {len(week_sets)} settled.")
     L.append(f"- Odds API credits left: {credits if credits is not None else 'unknown'}.")
     if TITLE_ODDS.exists():
         o = json.loads(TITLE_ODDS.read_text())

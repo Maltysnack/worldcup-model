@@ -1,5 +1,7 @@
 # November 2026 window report (12 to 17 Nov, UEFA Nations League)
 
+Corrected 16 Dec 2026: closing prices recovered from the run logs, coverage added, and two wrong statements fixed (the Italy win against the losses, and the record of the largest edges).
+
 Ledger verified with `worldcup-verify-ledger`: hash chains and bankroll replay OK. All 11 bets settled. Rules v1 in force (flat $10, min edge 3%, max odds 6.0). Results refreshed from the martj42 ingest.
 
 ## Bets
@@ -16,11 +18,36 @@ Ledger verified with `worldcup-verify-ledger`: hash chains and bankroll replay O
 | Mean model chance on the chosen side | 52.4% |
 | Mean margin-free Sportsbet chance on the chosen side | 45.1% |
 
-At 11 bets the P&L and ROI are noise. A single $29 win (Italy v France at 3.9) outweighs five losses.
+At 11 bets the P&L and ROI are noise. One result moves everything: without the $29 win on Italy v France at 3.9, the P&L would be -$35.60.
 
-## CLV: not available
+## Coverage
 
-Mean and median CLV are n/a. Every settlement has `closing_odds: null` and there is no `ledger/closing.jsonl`, so no closing prices were captured in this window. The closing-minutes_before distribution is therefore also empty. CLV is the only number worth reading at this sample size, so this window gave us no usable signal on it. The workflow fix to keep closing prices was committed on 20 Nov, after the window, so the next window is the first that can show CLV. Check `closing.jsonl` fills before trusting it.
+| Stage | Games |
+|---|---|
+| Internationals played 12 to 17 Nov (martj42) | 172 |
+| Listed by The Odds API (Nations League only) | 53 |
+| With a Sportsbet 1X2 price in the feed | 16 |
+| Bets | 11 |
+| Passes (no edge) | 5 |
+
+The Odds API has no market key for friendlies, African Cup of Nations qualifiers or the CONCACAF Nations League.
+
+## CLV: 7 of 11 bets
+
+Closing prices were captured for 7 bets but never committed, so `ledger/` has none and every settlement keeps `closing_odds: null`. The prices below come from the GitHub Actions logs. The ledger is append-only and is not backfilled.
+
+| Game | Pick | Bet | Close | Minutes before kickoff | CLV (margin-free) | CLV (raw) |
+|---|---|---|---|---|---|---|
+| Czech Republic v Spain | away | 1.17 | 1.19 | 47 | -8.8% | -1.7% |
+| Italy v France | home | 3.90 | 3.75 | 47 | -3.1% | +4.0% |
+| Netherlands v Greece | home | 1.56 | 1.50 | 71 | -2.3% | +4.0% |
+| Portugal v Denmark | home | 1.48 | 1.53 | 153 | -9.4% | -3.3% |
+| Belgium v Italy | home | 2.15 | 2.30 | 118 | -13.3% | -6.5% |
+| Croatia v Czech Republic | home | 1.56 | 1.42 | 118 | +2.3% | +9.9% |
+| Spain v England | home | 1.70 | 2.00 | 118 | -20.5% | -15.0% |
+| **Mean** | | | | | **-7.9%** | **-1.2%** |
+
+Three of seven beat the raw close. The other four bets (Turkey v Belgium, Germany v Netherlands, Greece v Serbia, Denmark v Norway) have no closing price: GitHub dropped the scheduled runs near those kickoffs. Seven prices, some taken two hours out, are a weak signal.
 
 ## By selection
 
@@ -30,7 +57,7 @@ Mean and median CLV are n/a. Every settlement has `closing_odds: null` and there
 | draw | 1 | 0 | -$10.00 |
 | away | 2 | 1 | -$8.30 |
 
-CLV by selection: n/a (see above). One bet was a draw (Greece v Serbia at 4.8, lost). None of the 16 priced games ended in a draw.
+One bet was a draw (Greece v Serbia at 4.8, lost). None of the 16 priced games ended in a draw.
 
 ## Passes
 
@@ -46,7 +73,7 @@ CLV by selection: n/a (see above). One bet was a draw (Greece v Serbia at 4.8, l
 | Italy v France | home | 3.9 | 11.7% | won (+$29.00) |
 | Croatia v Czech Republic | home | 1.56 | 9.9% | won (+$5.60) |
 
-The four largest edges went 2 from 5 on the list above. A 33.6% edge is far more likely to be model error than a real mispricing.
+The five largest edges went 2 from 5. A 33.6% edge is far more likely to be model error than a real mispricing.
 
 ## Model v margin-free Sportsbet, log-loss against results
 
@@ -62,4 +89,4 @@ The market beat the model on both subsets. The model is more confident than the 
 
 ## Recommendation
 
-Keep rules v1. 11 bets and no CLV cannot justify a change. Revisit a dated rules v2 only once CLV is being captured and there are roughly 100 or more settled bets. If the market keeps beating the model on log-loss then, the candidates are a higher minimum edge or shrinking model chances toward the market, to be tested on that data, not this window.
+Keep rules v1. 11 bets and 7 closing prices cannot justify a change. Revisit a dated rules v2 only once there are closing prices for most bets and roughly 100 or more settled bets. If the market keeps beating the model on log-loss then, the candidates are a higher minimum edge or shrinking model chances toward the market, to be tested on that data, not this window.
