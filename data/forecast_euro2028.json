@@ -1,7 +1,7 @@
 {
  "tournament": "euro2028",
  "name": "Euro 2028",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-21",
  "layers": {
   "form": false,
   "nt": true,
@@ -12,11 +12,11 @@
  "teams": [
   {
    "team": "Spain",
-   "p_champion": 0.3308,
-   "p_final": 0.472,
+   "p_champion": 0.3342,
+   "p_final": 0.4752,
    "p_qualify": 1.0,
    "rating_now": 2165,
-   "p_champion_elo": 0.3156,
+   "p_champion_elo": 0.3202,
    "elo": 2150,
    "layers": {
     "nt": 15
@@ -24,11 +24,11 @@
   },
   {
    "team": "England",
-   "p_champion": 0.2207,
-   "p_final": 0.3668,
+   "p_champion": 0.2222,
+   "p_final": 0.3692,
    "p_qualify": 1.0,
    "rating_now": 2103,
-   "p_champion_elo": 0.1811,
+   "p_champion_elo": 0.1753,
    "elo": 2070,
    "layers": {
     "nt": 8,
@@ -37,11 +37,11 @@
   },
   {
    "team": "France",
-   "p_champion": 0.1121,
-   "p_final": 0.225,
+   "p_champion": 0.1108,
+   "p_final": 0.2193,
    "p_qualify": 1.0,
    "rating_now": 2026,
-   "p_champion_elo": 0.1256,
+   "p_champion_elo": 0.1184,
    "elo": 2024,
    "layers": {
     "nt": 3
@@ -49,63 +49,63 @@
   },
   {
    "team": "Portugal",
-   "p_champion": 0.0664,
-   "p_final": 0.1492,
+   "p_champion": 0.0699,
+   "p_final": 0.1548,
    "p_qualify": 1.0,
    "rating_now": 1978,
-   "p_champion_elo": 0.0743,
+   "p_champion_elo": 0.0769,
    "elo": 1977,
    "layers": {
     "nt": 1
    }
   },
   {
-   "team": "Belgium",
-   "p_champion": 0.0424,
-   "p_final": 0.1051,
-   "p_qualify": 1.0,
-   "rating_now": 1933,
-   "p_champion_elo": 0.048,
-   "elo": 1933,
-   "layers": {}
-  },
-  {
    "team": "Netherlands",
-   "p_champion": 0.0365,
-   "p_final": 0.0956,
+   "p_champion": 0.0384,
+   "p_final": 0.1014,
    "p_qualify": 1.0,
    "rating_now": 1928,
-   "p_champion_elo": 0.0441,
+   "p_champion_elo": 0.0459,
    "elo": 1928,
    "layers": {}
   },
   {
-   "team": "Germany",
-   "p_champion": 0.0359,
-   "p_final": 0.0953,
+   "team": "Belgium",
+   "p_champion": 0.0383,
+   "p_final": 0.1041,
    "p_qualify": 1.0,
-   "rating_now": 1923,
-   "p_champion_elo": 0.0418,
-   "elo": 1923,
+   "rating_now": 1933,
+   "p_champion_elo": 0.0447,
+   "elo": 1933,
    "layers": {}
   },
   {
    "team": "Switzerland",
-   "p_champion": 0.0345,
-   "p_final": 0.0902,
+   "p_champion": 0.0362,
+   "p_final": 0.0905,
    "p_qualify": 1.0,
    "rating_now": 1918,
-   "p_champion_elo": 0.0376,
+   "p_champion_elo": 0.0386,
    "elo": 1918,
    "layers": {}
   },
   {
+   "team": "Germany",
+   "p_champion": 0.0356,
+   "p_final": 0.09,
+   "p_qualify": 1.0,
+   "rating_now": 1923,
+   "p_champion_elo": 0.0425,
+   "elo": 1923,
+   "layers": {}
+  },
+  {
    "team": "Italy",
-   "p_champion": 0.0297,
-   "p_final": 0.0845,
+   "p_champion": 0.0303,
+   "p_final": 0.0866,
    "p_qualify": 1.0,
    "rating_now": 1909,
-   "p_champion_elo": 0.0364,
+   "p_champion_elo": 0.0377,
    "elo": 1905,
    "layers": {
     "nt": 4
@@ -113,32 +113,32 @@
   },
   {
    "team": "Norway",
-   "p_champion": 0.0236,
-   "p_final": 0.0656,
-   "p_qualify": 1.0,
+   "p_champion": 0.0211,
+   "p_final": 0.0619,
+   "p_qualify": 0.998,
    "rating_now": 1885,
-   "p_champion_elo": 0.0263,
+   "p_champion_elo": 0.0276,
    "elo": 1885,
    "layers": {}
   },
   {
-   "team": "Croatia",
-   "p_champion": 0.0153,
-   "p_final": 0.047,
-   "p_qualify": 1.0,
-   "rating_now": 1851,
-   "p_champion_elo": 0.0135,
-   "elo": 1851,
+   "team": "Denmark",
+   "p_champion": 0.013,
+   "p_final": 0.0415,
+   "p_qualify": 0.995,
+   "rating_now": 1841,
+   "p_champion_elo": 0.0127,
+   "elo": 1841,
    "layers": {}
   },
   {
-   "team": "Denmark",
-   "p_champion": 0.0131,
-   "p_final": 0.0432,
-   "p_qualify": 1.0,
-   "rating_now": 1841,
-   "p_champion_elo": 0.0119,
-   "elo": 1841,
+   "team": "Croatia",
+   "p_champion": 0.0126,
+   "p_final": 0.0421,
+   "p_qualify": 0.998,
+   "rating_now": 1851,
+   "p_champion_elo": 0.015,
+   "elo": 1851,
    "layers": {}
   }
  ]
